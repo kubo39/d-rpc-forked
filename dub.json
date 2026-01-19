@@ -1,14 +1,18 @@
 {
 	"name": "tynukrpc",
 	"authors": [
-        "Eliott Dumeix",
-        "Tynuk"
+		"Eliott Dumeix",
+		"Tynuk",
+		"Hiroki Noda"
 	],
 	"description": "An RPC library",
 	"targetType": "library",
 	"license": "MIT",
 	"dependencies": {
-		"autointf": "~>1.2.0",
+		"autointf": {
+			"repository": "git+https://github.com/kubo39/d-autointf",
+			"version": "1a3086131aee6061dab455e9d1abab683d9d7109"
+		},
 		"vibe-d:data":  "*",
 		"vibe-d:utils": "*",
 		"vibe-core":  "*",

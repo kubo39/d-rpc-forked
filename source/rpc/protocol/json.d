@@ -1151,7 +1151,7 @@ public:
 }
 
 ///
-package class JsonRpcAutoAttributeClient(I) : I
+class JsonRpcAutoAttributeClient(I) : I
 {
     import autointf;
 
