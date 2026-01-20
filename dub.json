@@ -8,7 +8,10 @@
 	"targetType": "library",
 	"license": "MIT",
 	"dependencies": {
-		"autointf": "~>1.2.0",
+		"autointf": {
+			"repository": "git+https://github.com/Tynukua/d-autointf",
+			"version": "c05c76688902eaf4cc313e2ed02c3de8ffab64ed"
+		},
 		"vibe-d:data":  "*",
 		"vibe-d:utils": "*",
 		"vibe-core":  "*",
