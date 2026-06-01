@@ -59,7 +59,7 @@ public:
     ///
     private static immutable string[int] CODES_MESSAGE;
 
-    shared static this() @safe
+    shared static this() @trusted
     {
         CODES_MESSAGE[StdCodes.parseError] = "Parse error";
         CODES_MESSAGE[StdCodes.invalidRequest] = "Invalid Request";
